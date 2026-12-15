@@ -1,6 +1,10 @@
 <div align="center">
 
   <p>
+  <img src="./logo2.jpg" alt="Terminology System cover" width="100%">
+  </p>
+  
+  <p>
     <strong>KEY WORDS</strong>
   </p>
 
