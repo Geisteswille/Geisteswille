@@ -1,7 +1,7 @@
 <div align="center">
 
   <p>
-  <img src="./logo2.jpg" alt="Terminology System cover" width="100%">
+  <img src="./logo2.jpg" alt="Terminology System cover" width="50%">
   </p>
   
   <p>
